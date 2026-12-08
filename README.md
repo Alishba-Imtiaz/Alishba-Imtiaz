@@ -8,3 +8,4 @@ Welcome to my GitHub profile!
 - 💻 Interested in: Web Development and Software Development
 - 🚀 Working on improving my programming skills
 - 📫 Connect with me: [LinkedIn](LINwww.linkedin.com/in/alishba-imtiaz07)
+  ✨ Thanks for visiting my GitHub profile!
